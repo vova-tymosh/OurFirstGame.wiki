@@ -1,10 +1,10 @@
 
 ***
 
-Welcome to the [[Game wiki|EN:Home]]
+Welcome to the [[Game wiki|En:Home]]
 
 ***
 
-Ласкаво просимо на [[нашу Вікі|UA:Home]]
+Ласкаво просимо на [[нашу Вікі|Ua:Home]]
 
 ***
