@@ -42,3 +42,5 @@ http://www.mapeditor.org/download.html
 
 http://www.getpaint.net/download.html#download
 
+
+Фуф! Все, можна починати творити!
