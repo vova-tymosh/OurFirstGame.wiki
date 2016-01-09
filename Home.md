@@ -1,1 +1,2 @@
-Welcome to the OurFirstGame wiki!
+Go on [English]
+Продовжити [Українською] 
