@@ -1,2 +1,2 @@
-Go on [[English|English]]
-Продовжити [Українською][Українська]
+Welcome to the [[Game wiki|EN:Home]]
+Ласкаво просимо на [[нашу Вікі|UA:Home]]
