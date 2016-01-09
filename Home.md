@@ -1,2 +1,2 @@
-Go on [English][English]
+Go on [[English|English]]
 Продовжити [Українською][Українська]
