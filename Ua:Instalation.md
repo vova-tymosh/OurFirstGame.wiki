@@ -9,7 +9,8 @@
 Центр всього! Наша мова програмування. Перші пара ліній коду шо ви напишете перетворять вас на Програміста! https://www.python.org/ftp/python/3.5.1/python-3.5.1-amd64.exe
 
 При встановленні ОБОВ'ЯЗКОВО поставте галочку "Add Python 3.5 to PATH". Далі жмем "Install Now" і воно само все гарненько стає. 
-TODO - add image
+
+![](https://github.com/vavan/OurFirstGame/blob/master/res/python.png)
 
 
 
