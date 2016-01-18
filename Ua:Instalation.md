@@ -26,7 +26,7 @@
 `pip3 install pygame-1.9.2a0-cp35-none-win_amd64.whl`.
 
 ### Pyganim
-Ше одна бібліотека. Додає можливості анімації 
+Ше одна бібліотека. Додає можливості анімації. Поки ми її не використувуєм, заходьте завтра.
 
 ### PyCharm IDE
 IDE = Interactive Development Environment. Середовище в якому живуть програмісти. І не просто живуть, а творять! Вибирайте Community Edition - він безплатний.
@@ -34,7 +34,7 @@ IDE = Interactive Development Environment. Середовище в якому ж
 https://www.jetbrains.com/pycharm/download/
 
 ### Tiled. 
-Редактор карт для нашої гри. 
+Редактор карт для нашої гри. Можна ставити 64бітну версію (підтримка Python нам не потрібне).
 
 http://www.mapeditor.org/download.html
 
